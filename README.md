@@ -155,9 +155,9 @@ Con esas respuestas, la IA le propondrá qué plato o platos de la carta elegir.
 
 
 
-#Mapa ASG
+# Mapa ASG
 
-##Mapa
+## Mapa
 
 ### 🌱 Tabla ESG – ManAll-In
 
