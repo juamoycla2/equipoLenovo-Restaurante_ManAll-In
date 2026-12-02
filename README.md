@@ -152,3 +152,20 @@ Con esas respuestas, la IA le propondrá qué plato o platos de la carta elegir.
 |---|---|
 | **1. Recomendación de platos** | Hacer preguntas al cliente. |
 | **2. Control de la nevera** | Una nevera inteligente **o** una cámara situada encima de la nevera, colocada de modo que tenga buena visibilidad. |
+
+
+
+#Mapa ASG
+
+##Mapa
+
+### 🌱 Tabla ESG – ManAll-In
+
+| ODS (sección) | Hecho concreto de ManAll-In | Riesgo / Oportunidad | Por qué importa | Cómo lo aplicamos |
+|---|---|---|---|---|
+| 🌡️ **ODS 13 – Acción por el clima** (Ambiental) | Las cámaras frigoríficas y la cocina funcionan todo el día sin medir su consumo, y las cartas y comandas se hacen en papel | ⚠️ **Riesgo:** la factura eléctrica crece sin control<br>✅ **Oportunidad:** ahorrar energía con IoT | La energía es uno de los mayores gastos de un restaurante y es parte de los "gastos ocultos" (#3) | Sensores IoT en las cámaras, carta QR y proveedores km 0 |
+| 🐟 **ODS 14 – Vida submarina** (Ambiental) | Compramos pescado a **[X proveedores]** sin comprobar su origen, y el *take away* usa envases de plástico | ⚠️ **Riesgo:** sanciones por los plásticos de un solo uso<br>✅ **Oportunidad:** una imagen de marca sostenible | La sobrepesca encarece el producto y los clientes valoran cada vez más el origen | Pescado con sello MSC/ASC y envases compostables para llevar |
+| ⚖️ **ODS 5 – Igualdad de género** (Social) | La plantilla son **[X personas, X mujeres]** y no hay registro salarial | ⚠️ **Riesgo:** multa por no tener registro salarial (RD 902/2020)<br>✅ **Oportunidad:** retener talento | Es obligatorio para todas las empresas y afecta al ambiente de trabajo | Registro salarial y criterios de ascenso transparentes |
+| 🦺 **ODS 8 – Trabajo decente** (Social) | En cocina se trabaja con freidoras, cuchillos y suelos mojados, y los turnos se apuntan en la agenda | ⚠️ **Riesgo:** accidentes laborales y bajas<br>✅ **Oportunidad:** turnos digitales más justos | Una baja en un equipo pequeño paraliza el servicio | Formación en PRL (Ley 31/1995), EPIs y registro horario digital |
+| 🏛️ **ODS 16 – Instituciones sólidas** (Gobernanza) | Usamos monodosis en sala y envases de plástico no reciclables para llevar | ⚠️ **Riesgo:** sanción por incumplir la Ley 7/2022 de residuos<br>✅ **Oportunidad:** adelantarnos a la normativa | Desde 2023 la ley obliga a cobrar los envases de plástico y limita las monodosis | Cobrar los envases, cambiar a reutilizables y revisar la normativa cada año |
+| 📦 **ODS 12 – Consumo responsable** (Gobernanza) | El stock se controla con agenda y boli y se tiran **[X kg]** de comida a la semana | ⚠️ **Riesgo:** pérdidas económicas y multas por la Ley 1/2025 de desperdicio alimentario<br>✅ **Oportunidad:** ahorrar en compras | Sin datos de stock no se puede decidir qué comprar | Política interna de compras y control de stock con IA |
