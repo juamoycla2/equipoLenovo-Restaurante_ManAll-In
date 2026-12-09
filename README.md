@@ -153,6 +153,33 @@ Con esas respuestas, la IA le propondrá qué plato o platos de la carta elegir.
 | **1. Recomendación de platos** | Hacer preguntas al cliente. |
 | **2. Control de la nevera** | Una nevera inteligente **o** una cámara situada encima de la nevera, colocada de modo que tenga buena visibilidad. |
 
+## 🔐 8 · Ciberseguridad
+
+| Dato / sistema | Objetivo afectado | Riesgo | Medida |
+|---|---|---|---|
+| 📇 **Datos de clientes de las reservas** (nombre, correo y teléfono) | 🔒 Confidencialidad | Un correo falso de un «proveedor» roba la contraseña del SaaS de reservas y se filtran los datos de los clientes, lo que puede acabar en una sanción del RGPD | Verificación en dos pasos en el SaaS y formación del personal para reconocer correos de phishing |
+| 🧾 **TPV y comandas** (pedidos, cobros, facturas VeriFactu) | ⚡ Disponibilidad | Un *ransomware* o una caída deja el TPV parado en pleno servicio de cena: no se pueden tomar comandas ni cobrar | Copias de seguridad automáticas en la nube (SaaS) más una copia fuera del local probada cada mes, y router 4G/5G de respaldo |
+| 🌡️ **Sensores IoT de las cámaras y datos de inventario** | ✏️ Integridad | Un camarero que ya no trabaja aquí sigue teniendo la contraseña, o un sensor sin actualizar es atacado y se modifican las temperaturas o el stock sin que nadie se entere | Permisos mínimos y retirar los accesos el día que alguien se va, actualizar el firmware de los sensores y separar en VLAN la Wi-Fi de clientes y la de sistemas (VLAN OT de cocina) |
+
+## 🏁 Conclusión del Sprint 1
+
+Empezamos el Sprint 1 con una pregunta sencilla: **¿cómo funciona hoy ManAll-In y por qué le cuesta tanto?** La respuesta fue clara: un restaurante que trabaja casi en analógico, con reservas en una agenda, comandas que se cantan en cocina y un stock que nadie controla de verdad.
+
+### 🔍 Qué hemos descubierto
+
+| Área | Lo que encontramos | Lo que proponemos |
+|---|---|---|
+| 🏗️ **Arquitectura IT/OT** (#2, #5) | Sistemas sin separar y sin conectar | IT (stock, web, pedidos) y OT (carta QR, cocina) en VLAN separadas |
+| 🔥 **Puntos de dolor** (#3) | Atención lenta, herramientas ineficientes, trámites lentos y gastos ocultos | Digitalizar comandas, pagos y stock |
+| 🗂️ **Mapa de datos** | Datos de clientes, inventario y consumos dispersos o en papel | Centralizarlos y protegerlos (RGPD) |
+| 🤖 **IA** | Decisiones "a ojo" en la carta y en las compras | Recomendador de platos y control inteligente de la nevera |
+| 📡 **Tecnologías** | — | IoT/5G: coste bajo y gran impacto ✅<br>Blockchain: coste alto para nuestro tamaño ❌ |
+| ☁️ **Cloud** (#14) | Sin presupuesto ni personal de sistemas | **SaaS:** pago por uso, puesta en marcha en días y sin mantenimiento |
+
+
+### 🚀 Mirando al Sprint 2
+
+Con el diagnóstico tecnológico hecho, el siguiente paso es que esa digitalización sea **sostenible**: medir nuestro impacto ambiental, social y de gobernanza (ASG), analizar los retos y empezar a proponer medidas.
 
 
 # Mapa ASG
