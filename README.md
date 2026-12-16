@@ -1,6 +1,6 @@
 # Descripción de la pyme
 
-## 🍽️ Sobre ManAll-In
+## 🍽️ Sobre ManAll-In fs
 
 **ManAll-In** es una pyme de hostelería: un restaurante con servicio en sala, reservas y comida para llevar. Hoy trabaja de forma casi manual (agenda, boli y comandas que se cantan en cocina), lo que hace los trámites lentos y genera gastos ocultos.
 
