@@ -101,3 +101,40 @@
 | ⚠️ **Riesgo** | Que haya explotación laboral, discriminación o desigualdad entre trabajadores de diferentes nacionalidades, o que no se respeten sus derechos y condiciones de trabajo. |
 | ✅ **Oportunidad** | Un ambiente multicultural donde los trabajadores compartan conocimientos y tradiciones, con empleo digno, igualdad de oportunidades e integración social para personas migrantes. |
 | 🔗 **Fuente** |  |
+
+
+# 🛢️ Ficha 7 · Contaminación (A)
+
+**Responsable:** *Juan*
+
+| Campo | Contenido |
+|---|---|
+| 🏷️ **Reto y tipo** | Contaminación – **(A) Ambiental** |
+| 🍽️ **Relación con nuestra pyme** | Aceite usado y desechos de comida. |
+| 🎯 **Efecto sobre personas o negocio** | 💸 **Costes:** tirar el aceite en un sitio indebido es ilegal y conlleva multa. |
+| ⚠️ **Riesgo** | Gastos de reciclaje para la empresa. |
+| ✅ **Oportunidad** | Colaborar con el medio ambiente. |
+| 🔗 **Fuente** | Legislación. |
+
+### 💬 Revisión cruzada
+- 👍 **Una cosa buena:** Muy directo, no se enrolla 
+- 🔧 **Una mejora:** Demasiado génerico
+
+---
+
+# 🚫 Ficha 8 · Discriminación y exclusión (S)
+
+**Responsable:** *Juan*
+
+| Campo | Contenido |
+|---|---|
+| 🏷️ **Reto y tipo** | Discriminación y exclusión – **(S) Social** |
+| 🍽️ **Relación con nuestra pyme** | Entre empleados. |
+| 🎯 **Efecto sobre personas o negocio** | 👥 Desigualdad en el trato a las personas. |
+| ⚠️ **Riesgo** | Mala fama del local. |
+| ✅ **Oportunidad** | Ser majos. |
+| 🔗 **Fuente** | Sentido común. |
+
+### 💬 Revisión cruzada
+- 👍 **Una cosa buena:** Muy directo, no se enrolla 
+- 🔧 **Una mejora:** Demasiado génerico
