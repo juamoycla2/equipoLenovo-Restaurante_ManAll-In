@@ -46,7 +46,7 @@
 | 🎯 **Efecto sobre personas o negocio** | 💸 **Costes:** aumento de los costes y bajada de clientes. |
 | ⚠️ **Riesgo** | Todos los gastos suben, es más probable que los clientes no vengan y los ingresos bajan. |
 | ✅ **Oportunidad** | Es el momento ideal para maximizar la sostenibilidad dentro del local, contaminando y gastando lo menos posible. |
-| 🔗 **Fuente** | *(pendiente)* |
+| 🔗 **Fuente** |  |
 
 ### 💬 Revisión cruzada
 - 👍 **Una cosa buena:** Muy bien argumentado.
@@ -64,9 +64,40 @@
 | 🍽️ **Relación con nuestra pyme** | La desigualdad dentro de nuestra pyme, a nivel social y entre trabajadores, provocaría enfado, malestar y mala reputación para nuestro local. |
 | 🎯 **Efecto sobre personas o negocio** | 👥 **Productividad:** malestar entre los trabajadores del local. |
 | ⚠️ **Riesgo** | Mala reputación de nuestra pyme. |
-| ✅ **Oportunidad** | *(pendiente)* |
-| 🔗 **Fuente** | *(pendiente)* |
+| ✅ **Oportunidad** |  |
+| 🔗 **Fuente** |  |
 
 ### 💬 Revisión cruzada
 - 👍 **Una cosa buena:** Buena redacción en el apartado de relación.
 - 🔧 **Una mejora:** No hay oportunidad ni fuente.
+
+
+
+
+# 🐟 Ficha de Reto · Pérdida de biodiversidad (A)
+
+**Responsable:** *Raúl*
+
+| Campo | Contenido |
+|---|---|
+| 🏷️ **Reto y tipo** | Pérdida de biodiversidad – **(A) Ambiental** |
+| 🍽️ **Relación con nuestra pyme** | Evitar la compra de especies sobreexplotadas, comprar pescado de pesca sostenible y evitar el uso de plásticos que puedan llegar al mar. |
+| 🎯 **Efecto sobre personas o negocio** | 🌊 Evitar la pérdida de especies por la sobrepesca o por los plásticos que las envenenan, y con ello la pérdida irreversible de especies y el desequilibrio de los ecosistemas. |
+| ⚠️ **Riesgo** | Subida de precio de los platos con productos del mar sostenibles, que son más caros, y posible rechazo de los clientes. |
+| ✅ **Oportunidad** | Concienciar y no formar parte del consumo de especies sobreexplotadas, y atraer a clientes con conciencia sostenible. |
+| 🔗 **Fuente** |  |
+
+---
+
+# 🌍 Ficha de Reto · Desplazamiento y migración (S)
+
+**Responsable:** *Raul*
+
+| Campo | Contenido |
+|---|---|
+| 🏷️ **Reto y tipo** | Desplazamiento y migración – **(S) Social** |
+| 🍽️ **Relación con nuestra pyme** | Contratamos trabajadores (cocineros, camareros y personal de limpieza) de diferentes países y etnias. Esto puede atraer a personas de otros países o regiones que buscan oportunidades de empleo. |
+| 🎯 **Efecto sobre personas o negocio** | 🤝 Fomenta la migración legal y sostenible y ayuda a familias que buscan una vida mejor fuera de su país. |
+| ⚠️ **Riesgo** | Que haya explotación laboral, discriminación o desigualdad entre trabajadores de diferentes nacionalidades, o que no se respeten sus derechos y condiciones de trabajo. |
+| ✅ **Oportunidad** | Un ambiente multicultural donde los trabajadores compartan conocimientos y tradiciones, con empleo digno, igualdad de oportunidades e integración social para personas migrantes. |
+| 🔗 **Fuente** |  |
