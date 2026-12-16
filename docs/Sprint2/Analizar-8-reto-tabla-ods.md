@@ -9,7 +9,7 @@
 | 🎯 **Efecto sobre personas o negocio** | 🥗 **Seguridad alimentaria:** si las cámaras no aguantan el calor, se rompe la cadena de frío.<br>💸 **Costes:** la factura de luz y gas sube cada verano. |
 | ⚠️ **Riesgo** | Que una cámara falle en plena ola de calor y haya que tirar el género ([X €] de stock), o que algún cocinero sufra un golpe de calor y cause baja. La factura de energía es imprevisible. |
 | ✅ **Oportunidad** | Conocer de verdad nuestro consumo energético, reducir uno de los "gastos ocultos" (#3) y diferenciarnos como restaurante comprometido con el clima. |
-| 🔗 **Fuente** | Estimación del equipo a partir de las facturas de luz y gas de [meses]. |
+| 🔗 **Fuente** | Estimación del equipo a partir de las facturas de luz y gas de meses anteriores. |
 
 ### 💬 Revisión cruzada
 - 👍 **Una cosa buena:** Buena explicación de todos los puntos.
