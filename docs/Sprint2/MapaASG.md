@@ -1,5 +1,5 @@
 
-### 🌱 Tabla ESG – ManAll-In
+### 🌱 Tabla ASG – ManAll-In
 
 | ODS (sección) | Hecho concreto de ManAll-In | Riesgo / Oportunidad | Por qué importa | Cómo lo aplicamos |
 |---|---|---|---|---|
