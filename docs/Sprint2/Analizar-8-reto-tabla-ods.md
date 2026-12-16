@@ -103,7 +103,7 @@
 | 🔗 **Fuente** |  |
 
 
-# 🛢️ Ficha 7 · Contaminación (A)
+# 🛢️ Ficha de Reto · Contaminación (A)
 
 **Responsable:** *Juan*
 
@@ -122,7 +122,7 @@
 
 ---
 
-# 🚫 Ficha 8 · Discriminación y exclusión (S)
+# 🚫 Ficha de Reto · Discriminación y exclusión (S)
 
 **Responsable:** *Juan*
 
