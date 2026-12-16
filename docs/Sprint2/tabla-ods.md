@@ -33,3 +33,40 @@
 ### 💬 Revisión cruzada
 - 👍 **Una cosa buena:** Gran explicación sobre cómo afectaría a nuestro negocio.
 - 🔧 **Una mejora:** Explorar más a fondo la oportunidad generada.
+
+
+# ♻️ Ficha de reto · Agotamiento de recursos (A)
+
+**Responsable:** Gorka Senent Gómez
+
+| Campo | Contenido |
+|---|---|
+| 🏷️ **Reto y tipo** | Agotamiento de recursos – **(A) Ambiental** |
+| 🍽️ **Relación con nuestra pyme** | El agotamiento de recursos afecta directamente a nuestra pyme: si escasean recursos como los envases de un solo uso, los productos se encarecen, y la subida de precios conllevaría una bajada de clientela. |
+| 🎯 **Efecto sobre personas o negocio** | 💸 **Costes:** aumento de los costes y bajada de clientes. |
+| ⚠️ **Riesgo** | Todos los gastos suben, es más probable que los clientes no vengan y los ingresos bajan. |
+| ✅ **Oportunidad** | Es el momento ideal para maximizar la sostenibilidad dentro del local, contaminando y gastando lo menos posible. |
+| 🔗 **Fuente** | *(pendiente)* |
+
+### 💬 Revisión cruzada
+- 👍 **Una cosa buena:** Muy bien argumentado.
+- 🔧 **Una mejora:** No hay fuente.
+
+---
+
+# ⚖️ Ficha de Reto · Desigualdad (S)
+
+**Responsable:** Gorka Senent Gómez
+
+| Campo | Contenido |
+|---|---|
+| 🏷️ **Reto y tipo** | Desigualdad – **(S) Social** |
+| 🍽️ **Relación con nuestra pyme** | La desigualdad dentro de nuestra pyme, a nivel social y entre trabajadores, provocaría enfado, malestar y mala reputación para nuestro local. |
+| 🎯 **Efecto sobre personas o negocio** | 👥 **Productividad:** malestar entre los trabajadores del local. |
+| ⚠️ **Riesgo** | Mala reputación de nuestra pyme. |
+| ✅ **Oportunidad** | *(pendiente)* |
+| 🔗 **Fuente** | *(pendiente)* |
+
+### 💬 Revisión cruzada
+- 👍 **Una cosa buena:** Buena redacción en el apartado de relación.
+- 🔧 **Una mejora:** No hay oportunidad ni fuente.
