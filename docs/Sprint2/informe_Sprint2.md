@@ -224,3 +224,26 @@ flowchart LR
 | 🌱 **A** | Agotamiento de recursos | Seguir con indicadores de gasto eléctrico y de agua cuánto podemos ahorrar cada mes | Gorka | Tiempo y herramientas | Consumo de luz (kWh/mes) y de agua (m³/mes) según la factura |
 | 🤝 **S** | Discriminación y exclusión | Asegurar que ningún empleado sea tratado de forma injusta en el horario laboral ni en el contrato | Gorka | Tiempo | % de trabajadores satisfechos con sus condiciones laborales (encuesta) |
 | 🏛️🌱 **G / A** | Producción y consumo responsable | Con software, el cliente podrá elegir la cantidad exacta de cada alimento. Usar plástico 100 % reciclado y en poca cantidad | Juan | Tiempo y herramientas | Kg de comida desperdiciada y kg de plástico usado |
+
+
+## 🏁 Conclusión del Sprint 2
+
+### ✅ Lo positivo
+
+> Pese a la carga de trabajo y al cansancio, hemos sacado adelante el proyecto y **entregado todo lo necesario a tiempo**, sin dejar apenas deuda para el siguiente sprint.
+
+### 🔧 Lo que hay que mejorar
+
+> Donde más hemos fallado es en la **organización**:
+> - 📁 Las carpetas de OneDrive
+> - 🗂️ Las tarjetas de GitHub
+> - 👥 El seguimiento de quién hace cada cosa y qué falta para las siguientes entregas
+
+### 🎯 Decisión para el Sprint 3
+
+| Qué | Quién | Cómo |
+|---|---|---|
+| Seguimiento más cercano de lo que hace cada miembro del equipo | 🧭 Juan (Scrum Master) | **Regla:** no se empieza ninguna tarea sin crear antes su tarjeta y comunicarlo al resto del equipo |
+
+---
+
